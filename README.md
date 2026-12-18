@@ -1,6 +1,6 @@
-# Industrial Drive Systems — promotional website
+# Aveeon Website
 
-A premium dark-themed B2B industrial product enquiry website built with Vue 3, TypeScript and Vite.
+Promotional website for Aveeon Technology, built with Vue 3, TypeScript and Vite.
 
 ## Product families included
 - HD9X Medium-Voltage Drives
@@ -18,9 +18,11 @@ A premium dark-themed B2B industrial product enquiry website built with Vue 3, T
 ## Production build
 Run `npm run build`, then `npm run preview`.
 
+## Enquiry handling
+The enquiry form uses the visitor's email app. Submitting prepares a prefilled email addressed to `technical@aveeontech.com`; it does not store or transmit form data through a server.
+
 ## Before publishing
-- Confirm the product descriptions, model names, technical specifications, supported applications and claims with the product owner/manufacturer.
-- The product images are illustrative industrial imagery, not verified photographs of the listed models. Replace them with approved product images.
-- The enquiry form is frontend-only demo behaviour. Connect `submitEnquiry()` in `src/App.vue` to your CRM, backend API or form provider to receive enquiries.
-- Add company identity, real contact details, privacy policy, consent wording, analytics and SEO metadata.
-- Do not imply manufacturer affiliation or authorization unless it is accurate and approved.
+- Confirm product descriptions, model names, technical specifications, applications and claims with the product owner/manufacturer.
+- Replace illustrative images with approved imagery.
+- Add privacy policy, consent wording and analytics if required.
+- Do not imply manufacturer affiliation or authorization unless accurate and approved.
